@@ -9,3 +9,5 @@ I've worked across data, search, reporting, e-commerce, and logistics. I enjoy m
 I also write and make videos about work, faith, and life. You can explore my projects, writing, and ways to get in touch at [jattoabdul.com](https://jattoabdul.com/).
 
 Grow without losing yourself.
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jattoabdul&theme=0)](https://git-wrapped.com/profiles/jattoabdul)
